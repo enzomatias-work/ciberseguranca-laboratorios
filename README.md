@@ -5,7 +5,7 @@ Relatórios dos projetos de laboratório que desenvolvi no CTeSP em Ciberseguran
 ## Relatórios
 
 ### 1. Infraestrutura de rede e SIEM
-[Ver relatório](Firewall_OPNsense_DNS_e_DHCP_servidor_Web_monitoriza%C3%A7%C3%A3o_e_SIEM%20.pdf)
+[Ver relatório](01-OPNsense-Nagios-Wazuh.pdf)
 
 Rede empresarial para uma empresa fictícia de consultoria, com firewall, serviços de rede, monitorização e SIEM.
 
@@ -16,7 +16,7 @@ Rede empresarial para uma empresa fictícia de consultoria, com firewall, servi�
 - **SIEM:** Wazuh com agentes nos servidores e alerta de integridade de ficheiros (FIM)
 
 ### 2. Active Directory e serviços de infraestrutura
-[Ver relatório](Implementação_de_Active_Directory_e_Serviços_de_Infraestrutura.pdf)
+[Ver relatório](02-Active-Directory-Hyper-V.pdf)
 
 Infraestrutura Windows Server para uma organização com escritório central e filiais.
 
